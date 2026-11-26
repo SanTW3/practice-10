@@ -1,0 +1,35 @@
+PASS unit/1 pickup supports
+PASS unit/2 pickup cost
+PASS unit/3 standard supports
+PASS unit/4 standard wrong type
+PASS unit/5 standard overweight
+PASS unit/6 standard distance
+PASS unit/7 standard minimum
+PASS unit/8 express supports
+PASS unit/9 express overweight
+PASS unit/10 express minimum surcharge
+PASS unit/11 express distance surcharge
+PASS unit/12 factory standard
+PASS unit/13 factory express
+PASS unit/14 factory pickup
+PASS unit/15 service standard
+PASS unit/16 service rejects unsupported
+PASS unit/17 service pickup
+PASS unit/18 service express
+PASS unit/19 variant A drone boundary
+PASS unit/20 variant A drone forbidden
+PASS unit/21 variant B forces drone type
+PASS unit/22 variant B unsupported
+PASS unit/23 finite nonnegative request
+PASS unit/24 drone factory and zero distance
+PASS unit/25 service null
+PASS data/2
+PASS data/3
+PASS data/4
+PASS data/5
+PASS data/6
+PASS data/7
+PASS data/8
+PASS data/9
+PASS data/10
+TOTAL PASS=34 FAIL=0

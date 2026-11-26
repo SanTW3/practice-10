@@ -1,0 +1,3 @@
+type;distanceKm;weightKg;orderAmount | exit
+cost=4000.00
+ERROR unsupported delivery
